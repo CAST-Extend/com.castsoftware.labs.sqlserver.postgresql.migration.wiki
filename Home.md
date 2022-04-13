@@ -6,23 +6,27 @@ The extension is published under GNU LGPL v3 open source license
 ***
 
 # Table of content
+
 - [Introduction](#introduction)
-- [In what situation should you install this extension?](#situation)
-- [CAST AIP versions compatibility](#aipcompatibility)
-- [Supported DBMS servers](#supporteddbms)
-- [Configuration instructions](#configuration)
-- [Operation instructions](#Operation)
-   - [Source preparation and analysis configuration instructions](#preparation)
-   - [Analysis processing](#analysis)
-   - [Checks to be performed upon analysis](#checks)
-- [What results can you expect?](#expect)
-   - [List of custom objects](#objects)
-   - [List of links between custom objects](#links)
-   - [Sample graphical view in Enlighten](#graphical)
-   - [List of quality rules](#rules)
-- [Known issues](#KnownIssues)
-- [Limitations and potential enhancements](#limitations)
-- [Release Notes](#rn)
+- [In what situation should you install this extension?](#in-what-situation-should-you-install-this-extension-)
+  * [Use cases](#use-cases)
+- [SQL Server  versions compatibility](#sql-server--versions-compatibility)
+- [CAST AIP compatibility](#cast-aip-compatibility)
+- [Supported DBMS servers](#supported-dbms-servers)
+- [Configuration instructions](#configuration-instructions)
+- [Operation instructions](#operation-instructions)
+  * [Source preparation and analysis configuration instructions](#source-preparation-and-analysis-configuration-instructions)
+  * [Analysis Dependency](#analysis-dependency)
+- [What results can you expect?](#what-results-can-you-expect-)
+  * [List of custom objects:](#list-of-custom-objects-)
+  * [List of links between custom objects:](#list-of-links-between-custom-objects-)
+  * [Sample graphical view in Enlighten:](#sample-graphical-view-in-enlighten-)
+  * [List of quality rules](#list-of-quality-rules)
+- [Known issues](#known-issues)
+- [Limitations and potential enhancements](#limitations-and-potential-enhancements)
+- [Versions](#versions)
+  * [Version 1.0.0 Release Notes](#version-100-release-notes)
+
 
 >Warning: The Extension described in this document is delivered as-is. This Extension is made available by CAST User Community and governed by Open Source License. Please consider all necessary steps to validate and to test the Extension in your environment before using it in production.        
 The extension is published under GNU LGPL v3 open source license
