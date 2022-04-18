@@ -195,3 +195,6 @@ No
 
 ## Version 1.0.0 Release Notes
 Initial Version created by Labs community
+
+## Version 1.0.1 Release Notes
+Added following patterns DATENAME,CHARINDEX,NEWID
