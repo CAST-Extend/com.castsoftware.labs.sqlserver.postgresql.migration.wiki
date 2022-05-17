@@ -198,3 +198,6 @@ Initial Version created by Labs community
 
 ## Version 1.0.1 Release Notes
 Added following patterns DATENAME,CHARINDEX,NEWID
+
+## Version 1.0.2 Release Notes
+fixed a bug with CHARINDEX
